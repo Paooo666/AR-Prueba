@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="vini" size="1.000000 1.340206" />
+    <ImageTarget name="messicarta" size="1.000000 1.287879" />
+  </Tracking>
+</QCARConfig>
